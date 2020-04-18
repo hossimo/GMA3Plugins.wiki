@@ -7,7 +7,7 @@
 * CheckFIDCollision
 * CloseAllOverlays
 * CloseUndo
-* Cmd
+* [Cmd](https://github.com/hossimo/GMA3Plugins/wiki/Cmd)
 * CmdIndirect
 * CmdIndirectWait
 * CmdObj
