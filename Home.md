@@ -6,7 +6,7 @@
 * CheckDMXCollision
 * CheckFIDCollision
 * CloseAllOverlays
-* [https://github.com/hossimo/GMA3Plugins/wiki/CloseUndo](CloseUndo)
+* [CloseUndo](https://github.com/hossimo/GMA3Plugins/wiki/CloseUndo)
 * [Cmd](https://github.com/hossimo/GMA3Plugins/wiki/Cmd)
 * CmdIndirect
 * CmdIndirectWait
