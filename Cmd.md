@@ -1,6 +1,3 @@
-<!----- CMD ----->
-<a name="Cmd"></a>
-
 ## Cmd(string:command, [object:undo]) : string
 ### Breif:
 Enters a command on the command line with an optional undo object.

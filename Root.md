@@ -1,4 +1,3 @@
-<!-- Root -->
 <a name="Root"></a>
 
 ## Root() : object
@@ -17,4 +16,3 @@ object: Root
 local sequences = Root().ShowData.DataPools.Default.Sequences[1]
 Echo("Sequence 1's name is : %s", sequences.name) -- User 1 is called: Default
 ```
-<!-- Root -->

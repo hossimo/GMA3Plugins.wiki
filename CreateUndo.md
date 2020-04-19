@@ -1,6 +1,3 @@
-<!----- CreateUndo ----->
-<a name="CreateUndo"></a>
-
 ## CreateUndo(string:description) : object
 ### Breif:
 Creates an undo object

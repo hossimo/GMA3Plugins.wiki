@@ -1,5 +1,3 @@
-<a name="SetVar"></a>
-
 ## SetVar(object: variables, string:varName, var:value) : bool
 ### Paramiters:
  Name | Description | Optional

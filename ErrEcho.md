@@ -1,6 +1,3 @@
-<!-- ErrEcho -->
-<a name="ErrEcho"></a>
-
 ## ErrEcho(string:format ...)
 ### Breif:
 Outputs a red colored string to the consoles System Monitor
@@ -21,4 +18,3 @@ nil
     ErrEcho("%s, %s %f!", test, test, 100 + 20 + 3 + 0.0) -- Testing, Testing 123.000000! (float)
     ErrEcho("%s, %s %x!", test, test, 2748) -- Testing, Testing abc (hex)
 ```
-<!-- ErrEcho -->

@@ -1,5 +1,3 @@
-<a name="DelVar"></a>
-
 ## DelVar(object:variables, string "varName") : bool
 ### Paramiters:
  Name | Description | Optional
@@ -17,4 +15,3 @@ local setSuccess = SetVar(userVar, "COUNTER", 42)
 local result = GetVar(userVar, "COUNTER") -- result = 42
 local delSuccess = DelVar(userVar, "COUNTER") 
 ```
-<!--  DelVar -->

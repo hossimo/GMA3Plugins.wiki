@@ -1,5 +1,3 @@
-<a name="GlobalVars"></a>
-
 ## GlobalVars(): object
 ### Paramiters:
 None

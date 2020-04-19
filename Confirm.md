@@ -1,6 +1,3 @@
-<!----- Confirm ----->
-<a name="Confirm"></a>
-
 ## Confirm([string:Header [, string:Body]) : boolean
 ### Breif:
 Displays the user a OK/Cancel question with header and multiline body text
@@ -19,4 +16,3 @@ false: Cancel
 ```lua
 local result = Confirm("Do you want to exit?", "Are you sure?")
 ```
-<!----- Confirm ----->

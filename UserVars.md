@@ -1,5 +1,3 @@
-<a name="UserVars"></a>
-
 ## UserVars()
 ### Paramiters:
 None

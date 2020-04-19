@@ -1,5 +1,3 @@
-<a name="GetVar"></a>
-
 ## GetVar(object:variables, string:varName) : var
 ### Paramiters:
  Name | Description | Optional

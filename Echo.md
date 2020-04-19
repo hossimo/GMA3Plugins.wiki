@@ -1,6 +1,3 @@
-<!-- Echo -->
-<a name="Echo"></a>
-
 ## Echo(string:format ...)
 ### Breif:
 Outputs a yellow colored string to the consoles System Monitor
@@ -21,4 +18,3 @@ nil
     Echo("%s, %s %f!", test, test, 100 + 20 + 3 + 0.0) -- Testing, Testing 123.000000! (float)
     Echo("%s, %s %x!", test, test, 2748) -- Testing, Testing abc (hex)
 ```
-<!-- Echo -->

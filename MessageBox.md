@@ -1,6 +1,3 @@
-<!-- MessageBox -->
-<a name="MessageBox"></a>
-
 ## MessageBox(table:options) : table
 ### Brief:
  Displays a Message box with many options, a number of features are still to be determined.
@@ -89,4 +86,3 @@ table: {int:success, int:result, table:inputs, table:states}
     -- r[<state name>]         -- the value of the states
     -- r[states][<state name>] -- same as the above
 ```
-<!-- MessageBox -->

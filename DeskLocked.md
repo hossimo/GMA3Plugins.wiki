@@ -1,6 +1,3 @@
-<!-- DeskLocked -->
-<a name="DeskLocked"></a>
-
 ## DeskLocked() : bool
 ### Paramiters:
  Name | Description | Optional
@@ -20,4 +17,3 @@ bool: false = Desk is not locked
         Echo("Desk is unlocked")
     end
 ```
-<!-- DeskLocked -->

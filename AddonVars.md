@@ -1,6 +1,3 @@
-<!-- | AddonVars() | (string: addon Name)| userdata: addon variables| -->
-<a name="AddonVars"></a>
-
 ## AddonVars()
 ### Paramiters:
 None

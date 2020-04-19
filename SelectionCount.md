@@ -1,6 +1,3 @@
-<!-- SelectionCount -->
-<a name="SelectionCount"></a>
-
 ## SelectionCount() : int
 ### Brief:
 Returns a count of the number of fixtures selected
@@ -27,4 +24,3 @@ Fixture 2 thru 4
 local count = SelectionCount()
 Echo("Selected Count: %d", count) -- Selected Count: 3
 ```
-<!-- SelectionCount -->

@@ -1,6 +1,3 @@
-<!-- PopupInput -->
-<a name="PopupInput"></a>
-
 ## PopupInput(string:title, object: display_handle, table:values...[,string:selectedValue[,integer:x,integer:y]]}) : int
 ### Breif:
 Displays a Radio or Option list the user can select an item from and returns what item the user selected.
@@ -46,4 +43,3 @@ local r = PopupInput("TITLE", display_handle, {{"str", "String", nil}, {"int","N
 -- Number <-selected
 E(type(r) .. " = " .. r) -- returns the zero based numer of the selected item.
 ```
-<!-- PopupInput -->

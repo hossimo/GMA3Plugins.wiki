@@ -1,4 +1,3 @@
-<!-- TEMPLATE -->
 ## TEMPLATE(string:x, [object:undo]) : bool
 ### Brief:
 ### Paramiters:
@@ -17,4 +16,3 @@ string: "Ilegal Command"
 ```lua
 Code("Example")
 ```
-<!-- TEMPLATE -->

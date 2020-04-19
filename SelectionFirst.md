@@ -1,6 +1,3 @@
-<!-- SelectionFirst -->
-<a name="SelectionFirst"></a>
-
 ## SelectionFirst() : int, int, int, int
 ### Brief:
 Returns the first selected fxtures SubfixtureIndex, X, Y and, Z grid positions. The Fixtures subfixture ID is a representation of the fixture within the patch and does not directly reflect the fixtures FID or CID, for example. A fixture with no FID or CID still does have a valid SubfixtureIndex.
@@ -27,4 +24,3 @@ Fixture 1 thru 4
 local index, x, y, z = SelectionFirst()
 Echo("index: %d %d/%d/%d", index, x, y, z) -- index: 1 0/0/0
 ```
-<!-- SelectionFirst -->

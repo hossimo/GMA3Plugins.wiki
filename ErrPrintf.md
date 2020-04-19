@@ -1,6 +1,3 @@
-<!-- ErrPrintf -->
-<a name="ErrPrintf"></a>
-
 ## ErrPrintf(string:format ...)
 ### Breif:
 Outputs a white(1) colored string to the consoles Command Line History AND System Monitor
@@ -22,4 +19,3 @@ nil
     ErrPrintf("%s, %s %f!", test, test, 100 + 20 + 3 + 0.0) -- Testing, Testing 123.000000! (float)
     ErrPrintf("%s, %s %x!", test, test, 2748) -- Testing, Testing abc (hex)
 ```
-<!-- ErrPrintf -->

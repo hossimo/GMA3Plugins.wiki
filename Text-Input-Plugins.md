@@ -1,6 +1,3 @@
-<!-- vkPlugin -->
-<a name="vkPlugin"></a>
-
 ## Text Input Plugins
 ### Brief:
 This is an inital list of text inputs:
@@ -15,4 +12,3 @@ TextInput | ![](https://github.com/hossimo/GMA3Plugins/blob/master/Images/TextIn
 TextInputNumOnly | ![](https://github.com/hossimo/GMA3Plugins/blob/master/Images/TextInputNumOnly.png)
 TextInputNumOnlyRange | ![](https://github.com/hossimo/GMA3Plugins/blob/master/Images/TextInputNumOnlyRange.png)
 TextInputTimeOnly | ![](https://github.com/hossimo/GMA3Plugins/blob/master/Images/TextInputTimeOnly.png)
-<!-- vkPlugin -->

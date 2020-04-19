@@ -1,4 +1,3 @@
-<!-- CheckFIDCollision-->
 ## CheckFIDCollision(int:FID Start, int: Count) : bool
 ### Brief:
 Takes a Start FID and Count and returns True if there is no collision and False if there is.
