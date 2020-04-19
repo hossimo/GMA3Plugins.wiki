@@ -1,4 +1,3 @@
-<!----- CloseUndo ----->
 <a name="CloseUndo"></a>
 
 ## CloseUndo(object:undo) : boolean
