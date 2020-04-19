@@ -25,7 +25,7 @@
 * [Echo](https://github.com/hossimo/GMA3Plugins/wiki/Echo)
 * Enums
 * [ErrEcho](https://github.com/hossimo/GMA3Plugins/wiki/EchoErr)
-* ErrPrintf
+* [ErrPrintf](https://github.com/hossimo/GMA3Plugins/wiki/ErrPrintf)
 * Execute
 * Export
 * ExportCSV
@@ -100,15 +100,15 @@
 * RefreshLibrary
 * ReleaseType
 * RenewLayoutHook
-* Root
+* [Root](https://github.com/hossimo/GMA3Plugins/wiki/Root)
 * SaveExecConfig
-* Selection
+* [Selection](https://github.com/hossimo/GMA3Plugins/wiki/Selection)
 * SelectionComponentX
 * SelectionComponentY
 * SelectionComponentZ
-* SelectionCount
-* SelectionFirst
-* SelectionNext
+* [SelectionCount](https://github.com/hossimo/GMA3Plugins/wiki/SelectionCount)
+* [SelectionFirst](https://github.com/hossimo/GMA3Plugins/wiki/SelectionFirst)
+* [SelectionNext](https://github.com/hossimo/GMA3Plugins/wiki/SelectionNext)
 * SelectionNotifyBegin
 * SelectionNotifyEnd
 * SelectionNotifyObject
@@ -121,7 +121,7 @@
 * SetProgressRange
 * SetProgressText
 * [SetVar](https://github.com/hossimo/GMA3Plugins/wiki/SetVar)
-* ShowData
+* [ShowData](https://github.com/hossimo/GMA3Plugins/wiki/ShowData)
 * StartProgress
 * StopProgress
 * StrToHandle
@@ -173,3 +173,6 @@
 * type
 * utf8
 * xpcall
+
+# Referances
+* [Text Input Plugins](https://github.com/hossimo/GMA3Plugins/wiki/Text-Input-Plugins)
