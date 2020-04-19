@@ -1,6 +1,6 @@
 # grandMA3 LUA Functions
 
-* [AddIPAddress](https://github.com/hossimo/GMA3Plugins/wiki/AddIPAddress)
+* AddIPAddress
 * [AddonVars](https://github.com/hossimo/GMA3Plugins/wiki/AddonVars)
 * BuildDetails
 * CheckDMXCollision
