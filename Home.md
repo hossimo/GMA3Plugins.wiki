@@ -2,10 +2,10 @@
 
 * AddIPAddress
 * [AddonVars](AddonVars)
-* BuildDetails
-* CheckDMXCollision
+* [BuildDetails](BuildDetails)
+* [⚠ CheckDMXCollision](CheckDMXCollision)
 * [CheckFIDCollision](CheckFIDCollision)
-* CloseAllOverlays
+* [⚠ CloseAllOverlays](CloseAllOverlays)
 * [CloseUndo](CloseUndo)
 * [Cmd](Cmd)
 * CmdIndirect
@@ -51,7 +51,7 @@
 * GetFocusDisplay
 * GetPath
 * GetPathOverrideFor
-* GetPathSeparator
+* [GetPathSeparator](GetPathSeparator)
 * GetPathType
 * GetProgPhaser
 * GetProgPhaserValue
@@ -74,9 +74,9 @@
 * HandleToInt
 * HandleToStr
 * HookObjectChange
-* HostOS
-* HostSubType
-* HostType
+* [HostOS](HostOS)
+* [HostSubType](HostSubType)
+* [HostType](HostType)
 * Import
 * IncProgress
 * IntToHandle
