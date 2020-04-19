@@ -4,7 +4,7 @@
 * [AddonVars](https://github.com/hossimo/GMA3Plugins/wiki/AddonVars)
 * BuildDetails
 * CheckDMXCollision
-* CheckFIDCollision
+* [CheckFIDCollision](https://github.com/hossimo/GMA3Plugins/wiki/CheckFIDCollision)
 * CloseAllOverlays
 * [CloseUndo](https://github.com/hossimo/GMA3Plugins/wiki/CloseUndo)
 * [Cmd](https://github.com/hossimo/GMA3Plugins/wiki/Cmd)
