@@ -28,8 +28,8 @@
 * [ErrPrintf](ErrPrintf)
 * Execute
 * Export
-* ExportCSV
-* ExportJson
+* [ExportCSV](ExportCSV)
+* [ExportJson](ExportJson)
 * FileExists
 * FindBestDMXPatchAddr
 * FindBestFocus

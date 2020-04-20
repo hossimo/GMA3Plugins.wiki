@@ -16,3 +16,10 @@ string: "Ilegal Command"
 ```lua
 Code("Example")
 ```
+
+<!-- 
+⚠ Warning
+🛑 Error
+❓ Question
+✔ Optional
+-->
