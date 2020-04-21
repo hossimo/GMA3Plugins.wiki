@@ -59,6 +59,9 @@ local exportPath = GetPathOverrideFor("export", drives[selectedDrive + 1].path) 
 -- export the JSON the the selected path
 local result = ExportCSV(exportPath, data) -- as of 1.1.3.2 always returns nil
 
+-- sync the files to disk when done and before your user unplugs the device
+SyncFS()
+
 --written in the negitive since it seems to always return nil in 1.1.3.2
 if result == false then
     Echo("Failed to write to " .. exportPath)
