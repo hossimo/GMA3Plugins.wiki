@@ -30,7 +30,7 @@
 * Export
 * [⚠ ExportCSV](ExportCSV)
 * [⚠ ExportJson](ExportJson)
-* FileExists
+* [FileExists](FileExists)
 * FindBestDMXPatchAddr
 * FindBestFocus
 * FindNextFocus
