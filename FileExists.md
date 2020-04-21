@@ -13,9 +13,7 @@ bool : false = file does not exist
 
 ### Examples:
 ```lua
-    local sep = GetPathSeparator()
-    -- navigate to the demoshows path
-    local path = Root().Temp.DriveCollect[1].path .. sep .. ".." .. sep .. "demoshows"
+    local path = GetPath(26) -- gets the demo shows filder
     -- build two shows files to look for
     local files = {}
     files[1] = path .. sep .. "Demoshow_Fullsize_and_Light.show"

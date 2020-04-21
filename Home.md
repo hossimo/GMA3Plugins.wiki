@@ -49,7 +49,7 @@
 * GetExecutor
 * GetFocus
 * GetFocusDisplay
-* GetPath
+* [⚠ GetPath](GetPath)
 * GetPathOverrideFor
 * [GetPathSeparator](GetPathSeparator)
 * GetPathType
@@ -112,7 +112,7 @@
 * SelectionNotifyBegin
 * SelectionNotifyEnd
 * SelectionNotifyObject
-* SerialNumber
+* [SerialNumber](SerialNumber)
 * SetBlockInput
 * SetLED
 * SetProgPhaser
@@ -134,7 +134,7 @@
 * TouchObj
 * Unhook
 * [UserVars](UserVars)
-* Version
+* [Version](Version)
 * WaitModal
 * WaitObjectDelete
 * _G
