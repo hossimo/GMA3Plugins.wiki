@@ -44,8 +44,8 @@
 * GetChannelFunctionIndex
 * GetDMXUniverse
 * GetDMXValue
-* GetDisplayByIndex
-* GetDisplayCollect
+* [GetDisplayByIndex](GetDisplayByIndex)
+* [GetDisplayCollect](GetDisplayCollect)
 * GetExecutor
 * GetFocus
 * GetFocusDisplay
