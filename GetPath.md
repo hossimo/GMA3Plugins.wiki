@@ -15,6 +15,7 @@ Returns a path based on a string or index value
 string : Path
 
 This is a Dump of indexes 1 thru 80 from a grandMA3 Light
+```
 [
   "1 ",
   "2 ",
@@ -97,7 +98,7 @@ This is a Dump of indexes 1 thru 80 from a grandMA3 Light
   "79 /home/ma/MALightingTechnology/gma3_1.1.3/shared/lib_fixture_types/gobos/user",
   "80 /home/ma/MALightingTechnology/gma3_1.1.3/shared/lib_fixture_types/meshes/user"
 ]
-
+```
 ### Examples:
 ```lua
     Echo(GetPath(11))

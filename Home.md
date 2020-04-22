@@ -1,5 +1,13 @@
 # grandMA3 LUA Functions
 
+### Please note
+The below information is not official and has been tested on a trial and error basis thus may be missing or incorrect information. Please take care when using any of the below functions.
+
+### How can I help?
+If you have found and tested some function that has not been added to this list you can create an [Issue](https://github.com/hossimo/GMA3Plugins/issues/new?assignees=&labels=documentation&template=wiki-template.md&title=WIKI+-+TEMPLATE%28%29) with the details.
+
+***
+
 * AddIPAddress
 * [AddonVars](AddonVars)
 * [BuildDetails](BuildDetails)
@@ -173,6 +181,8 @@
 * type
 * utf8
 * xpcall
+
+***
 
 # Referances
 * [Text Input Plugins](Text-Input-Plugins)
