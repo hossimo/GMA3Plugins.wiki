@@ -25,7 +25,7 @@ If you have found and tested some function that has not been added to this list 
 * CurrentProfile
 * CurrentUser
 * DataPool
-* DefaultDisplayPositions
+* [DefaultDisplayPositions](DefaultDisplayPositions)
 * [DelVar](DelVar)
 * DeleteIPAddress
 * [DeskLocked](DeskLocked)
