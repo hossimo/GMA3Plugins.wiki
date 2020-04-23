@@ -1,15 +1,18 @@
-## TEMPLATE(string:x, [object:undo]) : bool
+## FunctionName(string:x, [object:undo]) : bool
 ### Brief:
+
 ### Paramiters:
- Name | Description | Optional
--- | -- | --
- string:x  | a thing |
- object:x | an optional thing | ✔
+ Name | Type  | Description | Optional
+-- | -- | -- | --
+param1  | string | a thing |
+param2 | object | an optional thing | ✔
 
 ### Returns:
-string: "Ok"
-string: "Syntax Error"
-string: "Ilegal Command"
+Type | Description
+-- | --
+string | "Ok"
+string | "Syntax Error"
+string | "Ilegal Command"
 ...
 
 ### Examples:

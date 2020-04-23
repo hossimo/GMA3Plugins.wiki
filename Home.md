@@ -86,7 +86,7 @@ If you have found and tested some function that has not been added to this list 
 * [HostSubType](HostSubType)
 * [HostType](HostType)
 * Import
-* IncProgress
+* [IncProgress](IncProgress)
 * IntToHandle
 * IsObjectValid
 * Keyboard
@@ -125,13 +125,13 @@ If you have found and tested some function that has not been added to this list 
 * SetLED
 * SetProgPhaser
 * SetProgPhaserValue
-* SetProgress
-* SetProgressRange
-* SetProgressText
+* [SetProgress](SetProgress)
+* [SetProgressRange](SetProgressRange)
+* [SetProgressText](SetProgressText)
 * [SetVar](SetVar)
 * [ShowData](ShowData)
-* StartProgress
-* StopProgress
+* [StartProgress](StartProgress)
+* [StopProgress](StopProgress)
 * StrToHandle
 * SyncFS
 * [TextInput](TextInput)
