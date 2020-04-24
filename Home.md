@@ -50,8 +50,8 @@ If you have found and tested some function that has not been added to this list 
 * GetButton
 * GetChannelFunction
 * GetChannelFunctionIndex
-* GetDMXUniverse
-* GetDMXValue
+* [GetDMXUniverse](GetDMXUniverse)
+* [GetDMXValue](GetDMXValue)
 * [GetDisplayByIndex](GetDisplayByIndex)
 * [GetDisplayCollect](GetDisplayCollect)
 * GetExecutor
