@@ -136,7 +136,7 @@ If you have found and tested some function that has not been added to this list 
 * SyncFS
 * [TextInput](TextInput)
 * [Time](Time)
-* Timer
+* [⚠ Timer](Timer)
 * ToAddr
 * Touch
 * TouchObj
