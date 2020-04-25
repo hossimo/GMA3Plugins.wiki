@@ -133,7 +133,7 @@ If you have found and tested some function that has not been added to this list 
 * [StartProgress](StartProgress)
 * [StopProgress](StopProgress)
 * StrToHandle
-* SyncFS
+* [SyncFS](SyncFS)
 * [TextInput](TextInput)
 * [Time](Time)
 * [⚠ Timer](Timer)
