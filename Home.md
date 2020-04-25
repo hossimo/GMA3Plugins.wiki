@@ -60,7 +60,7 @@ If you have found and tested some function that has not been added to this list 
 * [⚠ GetPath](GetPath)
 * GetPathOverrideFor
 * [GetPathSeparator](GetPathSeparator)
-* GetPathType
+* [GetPathType](GetPathType)
 * GetProgPhaser
 * GetProgPhaserValue
 * GetPropertyColumnId
