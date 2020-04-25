@@ -70,7 +70,7 @@ If you have found and tested some function that has not been added to this list 
 * GetSubfixture
 * GetSubfixtureCount
 * [GetTokenName](GetTokenName)
-* GetTokenNameByIndex
+* [GetTokenNameByIndex](GetTokenNameByIndex)
 * GetTopModal
 * GetUIChannel
 * GetUIChannelCount
