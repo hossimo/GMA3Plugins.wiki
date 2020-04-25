@@ -12,8 +12,7 @@ Type | Description
 
 ### Examples:
 ```lua
---partal example
-local drive = Root().Temp.DriveCollect[2] --assuming a USB disk is plugged in
+local drive = Root().Temp.DriveCollect[2] --assuming a USB disk is plugged into slot 2
 local sep = GetPathSeparator()
 local exportPath = GetPathOverrideFor("export", drive.path) .. sep .. "export.json"
 local data = {"one","two","three"}
