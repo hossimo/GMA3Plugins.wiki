@@ -69,7 +69,7 @@ If you have found and tested some function that has not been added to this list 
 * GetSelectedAttribute
 * GetSubfixture
 * GetSubfixtureCount
-* GetTokenName
+* [GetTokenName](GetTokenName)
 * GetTokenNameByIndex
 * GetTopModal
 * GetUIChannel
