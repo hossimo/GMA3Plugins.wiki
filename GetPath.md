@@ -1,11 +1,11 @@
 GetPath
-## GetPath(string:x, [object:undo]) : bool
+## GetPath(string:path | int:index, [object:undo]) : bool
 ### Brief:
 ⚠ Needs more information ⚠
 
 Returns a path based on a string or index value
 
-### Paramiters:
+### Parameters:
  Name | Description | Optional
 -- | -- | --
  string \| int : path \| index  | Path Type |
