@@ -138,7 +138,7 @@ If you have found and tested some function that has not been added to this list 
 * [Time](Time)
 * [⚠ Timer](Timer)
 * ToAddr
-* Touch
+* [Touch](Touch)
 * TouchObj
 * Unhook
 * [UserVars](UserVars)
