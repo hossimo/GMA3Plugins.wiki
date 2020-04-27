@@ -45,8 +45,8 @@ If you have found and tested some function that has not been added to this list 
 * FixtureType
 * FromAddr
 * GetAttributeByUIChannel
-* GetAttributeCount
-* GetAttributeIndex
+* [GetAttributeCount](GetAttributeCount)
+* [GetAttributeIndex](GetAttributeIndex)
 * GetButton
 * GetChannelFunction
 * GetChannelFunctionIndex
