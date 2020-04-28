@@ -68,7 +68,7 @@ If you have found and tested some function that has not been added to this list 
 * GetRTChannelCount
 * GetSelectedAttribute
 * GetSubfixture
-* GetSubfixtureCount
+* [GetSubfixtureCount](GetSubfixtureCount)
 * [GetTokenName](GetTokenName)
 * [GetTokenNameByIndex](GetTokenNameByIndex)
 * GetTopModal
@@ -186,3 +186,4 @@ If you have found and tested some function that has not been added to this list 
 
 # Referances
 * [Text Input Plugins](Text-Input-Plugins)
+* [SubFixtureDataObject](SubfixtureDataObject)
