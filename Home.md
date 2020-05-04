@@ -22,7 +22,7 @@ If you have found and tested some function that has not been added to this list 
 * [Confirm](Confirm)
 * [CreateUndo](CreateUndo)
 * CurrentExecPage
-* CurrentProfile
+* [CurrentProfile](CurrentProfile)
 * CurrentUser
 * DataPool
 * [DefaultDisplayPositions](DefaultDisplayPositions)
@@ -188,10 +188,11 @@ If you have found and tested some function that has not been added to this list 
 * [ActivationGroup](ActivationGroup)
 * [Attribute](Attribute)
 * [AttributeDefinations](AttributeDefinations)
+* [Feature](Feature)
+* [FeatureGroup](FeatureGroup)
 * [Patch Data Object](PatchDataObject)
 * [Root Data Object](RootDataObject)
 * [ShowData Data Object](ShowDataDataObject)
 * [SubFixture Data Object](SubfixtureDataObject)
-* [Feature](Feature)
-* [FeatureGroup](FeatureGroup)
+* [UserProfile](UserProfile)
 * [Text Input Plugins](Text-Input-Plugins)
