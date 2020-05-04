@@ -15,7 +15,7 @@ If the property name starts with a digit, contains a space or is a reserved word
   -- | -- | -- 
 :Parent()       | [Root](RootDataObject)  |
 :GetClass()     | string | "Root" 
-:Children()     | table | Returns a table listed in Children below
+:Children()     | table | Returns a table listed in [Children](#children) below
 Name | string | "Root"
 
 ### Children:
