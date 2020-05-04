@@ -98,7 +98,7 @@ If you have found and tested some function that has not been added to this list 
 * MultiLanguage
 * Obj
 * OverallDeviceCertificate
-* Patch
+* [Patch](Patch)
 * PluginVars
 * [PopupInput](PopupInput)
 * [Printf](Printf)

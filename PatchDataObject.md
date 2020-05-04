@@ -17,6 +17,7 @@ If the property name starts with a digit, contains a space or is a reserved word
 :GetClass()     | string | "Patch"
 :Children()     | table | Returns a table listed in Children below
 Name | string | "Patch"
+Lock | string | "SS"
 
 
 ### Children:
