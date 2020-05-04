@@ -44,7 +44,7 @@ If you have found and tested some function that has not been added to this list 
 * FindNextFocus
 * FixtureType
 * FromAddr
-* GetAttributeByUIChannel
+* [GetAttributeByUIChannel](GetAttributeByUIChannel)
 * [GetAttributeCount](GetAttributeCount)
 * [GetAttributeIndex](GetAttributeIndex)
 * GetButton
@@ -185,5 +185,13 @@ If you have found and tested some function that has not been added to this list 
 ***
 
 # Referances
+* [ActivationGroup](ActivationGroup)
+* [Attribute](Attribute)
+* [AttributeDefinations](AttributeDefinations)
+* [Patch Data Object](PatchDataObject)
+* [Root Data Object](RootDataObject)
+* [ShowData Data Object](ShowDataDataObject)
+* [SubFixture Data Object](SubfixtureDataObject)
+* [Feature](Feature)
+* [FeatureGroup](FeatureGroup)
 * [Text Input Plugins](Text-Input-Plugins)
-* [SubFixtureDataObject](SubfixtureDataObject)
