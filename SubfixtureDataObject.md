@@ -3,8 +3,8 @@
 This object represents a patched or previously patched fixture, channel or fixture with no FID or CID
 
 The property name can be refered as follows:
-- GetSubfixture(x).Name
-- GetSubfixture(x)["Name"]
+- `GetSubfixture(x).Name`
+- `GetSubfixture(x)["Name"]`
 
 If the property name starts with a digit, contains a space or is a reserved word you must use the ["Property"] syntax. See [Section 2.1 of the Lua manual for more information](https://www.lua.org/manual/5.1/manual.html#2.1)
 

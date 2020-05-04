@@ -67,7 +67,7 @@ If you have found and tested some function that has not been added to this list 
 * GetRTChannel
 * GetRTChannelCount
 * GetSelectedAttribute
-* GetSubfixture
+* [GetSubfixture](GetSubfixture)
 * [GetSubfixtureCount](GetSubfixtureCount)
 * [GetTokenName](GetTokenName)
 * [GetTokenNameByIndex](GetTokenNameByIndex)
