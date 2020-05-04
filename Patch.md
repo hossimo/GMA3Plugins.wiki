@@ -1,4 +1,4 @@
-## Patch() : [PatchDataObject](PatchDataObject) | 
+## Patch() : [PatchDataObject](PatchDataObject)
 ### Brief:
 Returns a [Patch Data Object](PatchDataObject)
 
