@@ -15,7 +15,7 @@ If the property name starts with a digit, contains a space or is a reserved word
   -- | -- | -- 
 :Parent()       | [Pages](PagesDataObject)  |
 :GetClass()     | string | "Page" 
-:Children()     | table | Returns an empty table
+:Children()     | table | Returns a table of Exec(ExecDataObject) attched to this page
 Lock | string | lock state
 No | number | Pool index for the selected page
 Index | function | Belive this returns a function that when called returns the same number as the above 'No' Property
