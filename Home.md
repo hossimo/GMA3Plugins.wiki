@@ -21,7 +21,7 @@ If you have found and tested some function that has not been added to this list 
 * CmdObj
 * [Confirm](Confirm)
 * [CreateUndo](CreateUndo)
-* CurrentExecPage
+* [CurrentExecPage](CurrentExecPage)
 * [CurrentProfile](CurrentProfile)
 * CurrentUser
 * DataPool
