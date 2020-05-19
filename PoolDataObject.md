@@ -13,25 +13,25 @@ If the property name starts with a digit, contains a space or is a reserved word
 ### Properties:
  Name | Type  | Description
   -- | -- | -- 
-:Parent(DataObject)       | [DataPools](DataPoolsDataObject)  |
-:GetClass(DataObject)     | string | "Pool" 
-:Children(DataObject)     | table | Returns a table of pool collections items listed below.
+:Parent()       | [DataPools](DataPoolsDataObject)  |
+:GetClass()     | string | "Pool" 
+:Children()     | table | Returns a table of pool collections items listed below.
 Lock | string | lock state
 No | number | Data Pool Index Number
 Name | string | Name of the DataPool
 
 ### Children:
 
-* [1] [Worlds](PresetsDataObject) -> World
-* [2] [Filters](PresetsDataObject) -> Filter
-* [3] [PresetPools](PresetsDataObject) -> Presets -> Preset
-* [4] [Groups](PresetsDataObject) -> Group
-* [5] [Sequences](PresetsDataObject) -> Sequence -> Cues -> Part
-* [6] [Plugins](PresetsDataObject) -> Plugin -> ComponentLua
-* [7] [Macros](PresetsDataObject) -> Macro -> MacroLine
-* [8] [StepRecipes](PresetsDataObject) -> StepRecipe -> StepRecipeStep
-* [9] [MaTricks](PresetsDataObject)
-* [10] [Configurations](PresetsDataObject) -> Configuration -> ConfigurationEntry
-* [11] [Pages](PresetsDataObject) -> Page -> Exec
-* [12] [Layouts](PresetsDataObject) -> Layout -> Element
-* [13] [Timecodes](PresetsDataObject) -> Timecode -> TrackGroup -> Track -> TrackRange -> CmdSubTrack -> CmdEvent
+* [1] [Worlds](WorldsDataObject) -> [World](WorldDataObject)
+* [2] [Filters](FiltersDataObject) -> [Filter](FilterDataObject)
+* [3] [PresetPools](PresetPoolsDataObject) -> [Presets](PresetsDataObject) -> [Preset](PresetDataObject)
+* [4] [Groups](GroupsDataObject) -> [Group](GroupDataObject)
+* [5] [Sequences](SequencesDataObject) -> [Sequence](SequenceDataObject) -> [Cues](CuesDataObject) -> [Part](PartDataObject)
+* [6] [Plugins](PluginsDataObject) -> [Plugin](PluginDataObject) -> [ComponentLua](ComponentLuaDataObject)
+* [7] [Macros](MacrosDataObject) -> [Macro](MacroDataObject) -> [MacroLine](MacroLineDataObject)
+* [8] [StepRecipes](StepRecipesDataObject) -> [StepRecipe](StepRecipeDataObject) -> [StepRecipeStep](StepRecipeStepDataObject)
+* [9] [MaTricks](MaTricksDataObject)
+* [10] [Configurations](ConfigurationsDataObject) -> [Configuration](ConfigurationDataObject) -> [ConfigurationEntry](ConfigurationEntryDataObject)
+* [11] [Pages](PagesDataObject) -> [Page](PageDataObject) -> [Exec](ExecDataObject)
+* [12] [Layouts](LayoutsDataObject) -> [Layout](LayoutDataObject) -> [Element](ElementDataObject)
+* [13] [Timecodes](TimecodesDataObject) -> [Timecode](TimecodeDataObject) -> [TrackGroup](TrackGroupDataObject) -> [Track](TrackDataObject) -> [TrackRange](TrackRangeDataObject) -> [CmdSubTrack](CmdSubTrackDataObject) -> [CmdEvent](CmdEventDataObject)
