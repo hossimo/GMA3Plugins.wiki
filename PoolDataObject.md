@@ -22,16 +22,16 @@ Name | string | Name of the DataPool
 
 ### Children:
 
-* [1] [Worlds](WorldsDataObject)
-* [2] [Filters](FiltersDataObject)
-* [3] [PresetPools](PresetPoolsDataObject)
-* [4] [Groups](GroupsDataObject)
-* [5] [Sequences](SequencesDataObject)
-* [6] [Plugins](PluginsDataObject)
-* [7] [Macros](MacrosDataObject)
-* [8] [StepRecipes](StepRecipesDataObject)
-* [9] [MaTricks](MaTricksDataObject)
-* [10] [Configurations](ConfigurationsDataObject)
-* [11] [Pages](PagesDataObject)
-* [12] [Layouts](LayoutsDataObject)
-* [13] [Timecodes](TimecodesDataObject)
+* [1] [Worlds](PresetsDataObject) -> World
+* [2] [Filters](PresetsDataObject) -> Filter
+* [3] [PresetPools](PresetsDataObject) -> Presets -> Preset
+* [4] [Groups](PresetsDataObject) -> Group
+* [5] [Sequences](PresetsDataObject) -> Sequence -> Cues -> Part
+* [6] [Plugins](PresetsDataObject) -> Plugin -> ComponentLua
+* [7] [Macros](PresetsDataObject) -> Macro -> MacroLine
+* [8] [StepRecipes](PresetsDataObject) -> StepRecipe -> StepRecipeStep
+* [9] [MaTricks](PresetsDataObject)
+* [10] [Configurations](PresetsDataObject) -> Configuration -> ConfigurationEntry
+* [11] [Pages](PresetsDataObject) -> Page -> Exec
+* [12] [Layouts](PresetsDataObject) -> Layout -> Element
+* [13] [Timecodes](PresetsDataObject) -> Timecode -> TrackGroup -> Track -> TrackRange -> CmdSubTrack -> CmdEvent
