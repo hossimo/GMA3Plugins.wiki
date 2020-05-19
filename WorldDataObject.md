@@ -13,13 +13,13 @@ If the property name starts with a digit, contains a space or is a reserved word
 ### Properties:
  Name | Type  | Description
   -- | -- | -- 
-:Parent(DataObject)       | [DataPools](DataPoolsDataObject)  |
-:GetClass(DataObject)     | string | "Worlds" 
-:Children(DataObject)     | table | Returns a table of [World](WorldDataObject) Data Objects. these represent pool items.
+:Parent()       | [Worlds](WorldsDataObject)  |
+:GetClass()     | string | "World" 
+:Children()     | nil |
 Lock | string | lock state
 No | number | Data Pool Index Number
 Name | string | Name of the DataPool
-Appearance [Appearance Data Object](AppearanceDataObject)
 Scribble | [Scribble Data Object](ScribbleDataObject)
+Appearance [Appearance Data Object](AppearanceDataObject)
 Mode | string | E.g. "Scaling"
 ❓ Master | ?? | The stored level of the master, not sure of this property name.
