@@ -32,7 +32,7 @@ If you have found and tested some function that has not been added to this list 
 * DirList
 * [Echo](Echo)
 * Enums
-* [ErrEcho](EchoErr)
+* [ErrEcho](ErrEcho)
 * [ErrPrintf](ErrPrintf)
 * Execute
 * Export

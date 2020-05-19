@@ -1,4 +1,4 @@
-## GetSubfixture(int:subfixture_index : [subfixture_object](SubfixtureDataObject)
+## GetSubfixture(int:subfixture_index) : [subfixture_object](SubfixtureDataObject)
 ### Brief:
 Returns the SubFixture data object for the given index. The SubFixture index is a value between 1 and the [GetSubfixtureCount()](GetSubfixtureCount). Also a subfixture_index of 0 always returns the Universal Fixture.
 
