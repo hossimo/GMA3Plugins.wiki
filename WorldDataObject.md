@@ -19,7 +19,7 @@ If the property name starts with a digit, contains a space or is a reserved word
 Lock | string | lock state
 No | number | Data Pool Index Number
 Name | string | Name of the DataPool
-Scribble | [Scribble Data Object](ScribbleDataObject)
-Appearance [Appearance Data Object](AppearanceDataObject)
+Scribble | [Scribble](ScribbleDataObject)
+Appearance | [Appearance](AppearanceDataObject)
 Mode | string | E.g. "Scaling"
 ❓ Master | ?? | The stored level of the master, not sure of this property name.
