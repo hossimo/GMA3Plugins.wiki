@@ -13,9 +13,16 @@ If the property name starts with a digit, contains a space or is a reserved word
 ### Properties:
  Name | Type  | Description
   -- | -- | -- 
-:Parent(DataObject)       | [DataPools](DataPoolsDataObject)  |
+:Parent(DataObject)       | [Pool](PoolsDataObject)  |
 :GetClass(DataObject)     | string | "Groups"
 :Children(DataObject)     | table | Returns a table of [Group](GroupDataObject) Data Objects. these represent Group pool items.
 Lock | string | lock state
 No | number | Data Pool Index Number
 Name | string | Name of the DataPool
+FontSize | TBD | Not Used?
+ShowEmpty | TBD | Not Used?
+PoolColor | TBD | Not Used?
+ForAllColor | TBD | Not Used?
+EmptyColor | TBD | Not Used?
+ForSomeColor | TBD | Not Used?
+ForNoneColor | TBD | Not Used?
