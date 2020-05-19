@@ -24,7 +24,7 @@ If you have found and tested some function that has not been added to this list 
 * [CurrentExecPage](CurrentExecPage)
 * [CurrentProfile](CurrentProfile)
 * CurrentUser
-* DataPool
+* [DataPool](DataPool)
 * [DefaultDisplayPositions](DefaultDisplayPositions)
 * [DelVar](DelVar)
 * DeleteIPAddress
