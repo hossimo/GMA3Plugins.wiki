@@ -1,4 +1,5 @@
 # grandMA3 LUA Functions
+*Updated for 1.1.4.2*
 
 ### Please note
 The below information is not official and has been tested on a trial and error basis thus may be missing or incorrect information. Please take care when using any of the below functions.
