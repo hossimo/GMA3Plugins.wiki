@@ -23,7 +23,7 @@ local filename = "ExportFile.JSON"
 local drives = Root().Temp.DriveCollect
 local sep = GetPathSeparator()
 local selectedDrive -- users selected drive
-local options       -- popup options
+local options = {}  -- popup options
 
 -- data to store, three levels of tables
 local data = {
