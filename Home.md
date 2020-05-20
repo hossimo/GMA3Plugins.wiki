@@ -95,7 +95,7 @@ If you have found and tested some function that has not been added to this list 
 * [MessageBox](MessageBox)
 * Mouse
 * MouseObj
-* MultiLanguage
+* ~~MultiLanguage~~ removed in 1.1.4.2?
 * Obj
 * OverallDeviceCertificate
 * [Patch](Patch)
@@ -155,8 +155,10 @@ If you have found and tested some function that has not been added to this list 
 * dofile
 * error
 * getmetatable
+* idx
 * io
 * ipairs
+* last
 * load
 * loadfile
 * math
@@ -175,7 +177,6 @@ If you have found and tested some function that has not been added to this list 
 * setmetatable
 * string
 * table
-* tableToString
 * tonumber
 * tostring
 * type
