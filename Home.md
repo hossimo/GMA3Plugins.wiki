@@ -59,7 +59,7 @@ If you have found and tested some function that has not been added to this list 
 * GetFocus
 * GetFocusDisplay
 * [⚠ GetPath](GetPath)
-* GetPathOverrideFor
+* [GetPathOverrideFor](GetPathOverrideFor)
 * [GetPathSeparator](GetPathSeparator)
 * [GetPathType](GetPathType)
 * GetProgPhaser
