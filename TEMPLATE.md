@@ -1,7 +1,7 @@
-## FunctionName(string:x, [object:undo]) : bool
+## FunctionName(string:x, [object:optional]) : bool
 ### Brief:
 
-### Paramiters:
+### Parameters:
  Name | Type  | Description | Optional
 -- | -- | -- | --
 param1  | string | a thing |
@@ -12,7 +12,7 @@ Type | Description
 -- | --
 string | "Ok"
 string | "Syntax Error"
-string | "Ilegal Command"
+string | "Illegal Command"
 ...
 
 ### Examples:
