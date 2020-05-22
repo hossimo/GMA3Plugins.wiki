@@ -15,5 +15,5 @@ path : string "Drive\xx\xxx" on Windows
 ### Examples:
 ```lua
 local importBackups = GetPathOverrideFor("backups","G:\")
-E(importBackups) -- G:\grandMA3\shared\backups
+E(importBackups) -- "G:\grandMA3\shared\backups"
 ```
