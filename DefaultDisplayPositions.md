@@ -21,11 +21,11 @@ default_display_object | Data object needs further details
 ```lua
     local display = DefaultDisplayPositions()
     for i = 1, display.count, 1 do
-        Echo ("%s x: y: w: h:", display[i].name,
-                                display[i].x,
-                                display[i].y,
-                                display[i].w,
-                                display[i].h
+        Echo ("%s x:%d y:%d w:%d h:%d", display[i].name,
+                                        display[i].x,
+                                        display[i].y,
+                                        display[i].w,
+                                        display[i].h
         )
     end
 
