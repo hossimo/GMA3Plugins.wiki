@@ -14,7 +14,7 @@ backColor : int\|string|The dialog chrome color. This color can be a number or s
 timeout : number|Number of MS the dialog will show for|✔
 timeoutResultCancel : bool| TBD |✔
 timeoutResultID : int| The result value is the dialog times out|✔
-icon : int\|string|A Texture to display in the top left corner of the dialog. can be a texture name or it's index number. a listing a availible textures and indexes can be found by listing the GraphicsToor/TextureCollect/Textures path in the console or in onPC by navagating to the `C:\ProgramData\MALightingTechnology\gma3_1.1.3\shared\resource\textures` folder for a list of names. |✔
+icon : int\|string|A Texture to display in the top left corner of the dialog. can be a texture name or it's index number. a listing a availible textures and indexes can be found by listing the GraphicsRoot/TextureCollect/Textures path in the console or in onPC by navagating to the `C:\ProgramData\MALightingTechnology\gma3_1.1.3\shared\resource\textures` folder for a list of names. |✔
 titleTextColor : int\|string| See `backColor` |✔
 messageTextColor : int\|string| See `backColor` |✔
 message : String|multiline dialog message|
