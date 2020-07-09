@@ -7,7 +7,7 @@ Exports a text file in JSON format of the specified data to the selected file na
 ⚠ as of 1.1.4.2 does not seem to export valid JSON, as an example:
 ```lua
 local payload = {one = "", two = true}
-ExportJson("c:\File.json", payload)
+ExportJson("c:\\File.json", payload)
 ```
 exports:
 ```
