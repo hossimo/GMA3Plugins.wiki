@@ -1,5 +1,5 @@
 # grandMA3 LUA Functions
-*Updated for 1.1.4.2*
+*Updated for 1.2.0.2*
 
 ### Please note
 The below information is not official and has been tested on a trial and error basis thus may be missing or incorrect information. Please take care when using any of the below functions.
@@ -62,6 +62,7 @@ If you have found and tested some function that has not been added to this list 
 * [GetPathOverrideFor](GetPathOverrideFor)
 * [GetPathSeparator](GetPathSeparator)
 * [GetPathType](GetPathType)
+* GetPresetData
 * GetProgPhaser
 * GetProgPhaserValue
 * GetPropertyColumnId
@@ -73,6 +74,7 @@ If you have found and tested some function that has not been added to this list 
 * [GetTokenName](GetTokenName)
 * [GetTokenNameByIndex](GetTokenNameByIndex)
 * GetTopModal
+* GetTopOverlay
 * GetUIChannel
 * GetUIChannelCount
 * GetUIChannelIndex
@@ -123,6 +125,7 @@ If you have found and tested some function that has not been added to this list 
 * SelectionNotifyObject
 * [SerialNumber](SerialNumber)
 * SetBlockInput
+* Set Color
 * SetLED
 * SetProgPhaser
 * SetProgPhaserValue
@@ -131,6 +134,7 @@ If you have found and tested some function that has not been added to this list 
 * [SetProgressText](SetProgressText)
 * [SetVar](SetVar)
 * [ShowData](ShowData)
+* ShowSettings
 * [StartProgress](StartProgress)
 * [StopProgress](StopProgress)
 * StrToHandle
