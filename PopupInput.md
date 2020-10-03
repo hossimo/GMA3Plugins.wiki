@@ -1,18 +1,18 @@
 ## PopupInput(string:title, object: display_handle, table:values...[,string:selectedValue[,integer:x,integer:y]]}) : int
-### Breif:
+### Brief:
 Displays a Radio or Option list the user can select an item from and returns what item the user selected.
 
 This seems to allow several types for options including strings, numbers and maybe, LUA or other display handles. more information is needed.
 
-### Paramiters:
+### Parameters:
  Name | Description | Optional
 -- | -- | --
  string:title  | Title of the dialog box | ✔ (string or nil)
  object:displayhandel | the main display_value | 
- table: value | Can be a table value of strings for each option or a table of tables in the format of {"int" \| "str" \| "lua" \| "handle", name , type dependant}. This second methoud needs more details |
+ table: value | Can be a table value of strings for each option or a table of tables in the format of {"int" \| "str" \| "lua" \| "handle", name , type dependant}. This second method needs more details |
  string: selectedvalue | String of selected value | ✔
- integer: x | X Position of Dialog | ✔
- integer: y | Y Position of Dialog | ✔
+ integer: x | X position of Left side of the Dialog | ✔
+ integer: y | Y position of Top of the dialog Dialog | ✔
 
 ### Returns:
 nil: if user cancels
@@ -35,11 +35,12 @@ local function Main(display_handle,argument) -- we need this display_handle
     -- ...
 end
 ```
-Option 2: Needs more details
+Option 2:
 ```lua
-local r = PopupInput("TITLE", display_handle, {{"str", "String", nil}, {"int","Number", 123}}, "123", 1, 1)
+local r = PopupInput("TITLE", display_handle, {{"str", "String", nil}, {"int","Number", 123}}, "123", 100, 200)
 -- displays:
 -- String
 -- Number <-selected
+-- Dialog is located approximately at 100 pixels left and 200 pixels from the top of the display.
 E(type(r) .. " = " .. r) -- returns the zero based number of the selected item.
 ```
