@@ -11,8 +11,8 @@ This seems to allow several types for options including strings, numbers and may
  object:displayhandel | the main display_value | 
  table: value | Can be a table value of strings for each option or a table of tables in the format of {"int" \| "str" \| "lua" \| "handle", name , type dependant}. This second methoud needs more details |
  string: selectedvalue | String of selected value | ✔
- integer: x | *Not sure what this does* | ✔
- integer: y | *Not sure what this does* | if x?
+ integer: x | X Position of Dialog | ✔
+ integer: y | Y Position of Dialog | ✔
 
 ### Returns:
 nil: if user cancels
@@ -41,5 +41,5 @@ local r = PopupInput("TITLE", display_handle, {{"str", "String", nil}, {"int","N
 -- displays:
 -- String
 -- Number <-selected
-E(type(r) .. " = " .. r) -- returns the zero based numer of the selected item.
+E(type(r) .. " = " .. r) -- returns the zero based number of the selected item.
 ```
