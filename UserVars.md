@@ -1,5 +1,5 @@
 ## UserVars()
-### Paramiters:
+### Parameters:
 None
 ### Returns:
 object: UserVars Object
