@@ -5,8 +5,7 @@ None
 object: UserVars Object
 
 ### Examples:
-```lua
--- HAVE NOT TRIED THIS YET
-local v = UserVars()
-local result = DelVar(v, "Counter") -- Deletes the COUNTER UserVar
-```
+local userVar = UserVars()  --grab the user var object to be used in Set/Get/Delete operations
+local setSuccess = SetVar(userVar, "COUNTER", 42)
+local result = GetVar(userVar, "COUNTER") -- result = 42
+local delSuccess = DelVar(userVar, "COUNTER") 
