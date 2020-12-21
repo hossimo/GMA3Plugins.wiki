@@ -155,7 +155,7 @@ If you have found and tested some function that has not been added to this list 
 * __CallbacksRegistry
 * assert
 * collectgarbage
-* coroutine
+* [coroutine](coroutine)
 * debug
 * dofile
 * error
