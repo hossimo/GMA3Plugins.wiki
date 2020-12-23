@@ -31,7 +31,7 @@ Name            | string | "Root"
 * [8] VirtualKeys
 * [9] HardwareConfigurations
 * [10] KeyboardLayouts
-* [11] [ShowData](ShowDataDataObject.md)
+* [11] [ShowData](ShowDataDataObject)
 * [12] TimeCodeSlots
 * [13] ColorTheme
 * [14] Menues
