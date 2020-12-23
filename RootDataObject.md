@@ -21,25 +21,23 @@ Name            | string | "Root"
 
 ### Children:
 
-```
-[1] MessageCenter
-[2] StationSettings
-[3] Interfaces
-[4] KeyRegistry
-[5] ManetSocket
-[6] UsbNotifier
-[7] WebServer
-[8] VirtualKeys
-[9] HardwareConfigurations
-[10] KeyboardLayouts
-[11] [ShowData](ShowDataDataObject.md)
-[12] TimeCodeSlots
-[13] ColorTheme
-[14] Menues
-[15] Addons
-[16] GraphicsRoot
-[17] Temp
-[18] Certificates
-[19] DeviceConfigurations
-[20] HardwareStatus
-```
+* [1] MessageCenter
+* [2] StationSettings
+* [3] Interfaces
+* [4] KeyRegistry
+* [5] ManetSocket
+* [6] UsbNotifier
+* [7] WebServer
+* [8] VirtualKeys
+* [9] HardwareConfigurations
+* [10] KeyboardLayouts
+* [11] [ShowData](ShowDataDataObject.md)
+* [12] TimeCodeSlots
+* [13] ColorTheme
+* [14] Menues
+* [15] Addons
+* [16] GraphicsRoot
+* [17] Temp
+* [18] Certificates
+* [19] DeviceConfigurations
+* [20] HardwareStatus
