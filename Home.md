@@ -101,7 +101,7 @@ If you have found and tested some function that has not been added to this list 
 * Mouse
 * MouseObj
 * [MultiLanguage](MultiLanguage): table | nil
-* Obj
+* [Obj](Obj): table
 * OverallDeviceCertificate
 * [Patch](Patch)
 * PluginVars
