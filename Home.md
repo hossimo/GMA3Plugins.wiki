@@ -100,7 +100,7 @@ If you have found and tested some function that has not been added to this list 
 * [MessageBox](MessageBox)
 * Mouse
 * MouseObj
-* MultiLanguage
+* [MultiLanguage](MultiLanguage): table | nil
 * Obj
 * OverallDeviceCertificate
 * [Patch](Patch)
