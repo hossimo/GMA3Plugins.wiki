@@ -32,7 +32,7 @@ If you have found and tested some function that has not been added to this list 
 * [DeskLocked](DeskLocked)
 * DirList
 * [Echo](Echo)
-* Enums
+* [Enums](Enums): table
 * [ErrEcho](ErrEcho)
 * [ErrPrintf](ErrPrintf)
 * ~~Execute~~ _removed in v1.4.0.2_
