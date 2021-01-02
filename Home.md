@@ -1,5 +1,5 @@
 # grandMA3 LUA Functions
-*Updated for 1.2.0.2*
+*Updated for 1.4.0.2*
 
 ### Please note
 The below information is not official and has been tested on a trial and error basis thus may be missing or incorrect information. Please take care when using any of the below functions.
@@ -35,7 +35,7 @@ If you have found and tested some function that has not been added to this list 
 * Enums
 * [ErrEcho](ErrEcho)
 * [ErrPrintf](ErrPrintf)
-* Execute
+* ~~Execute~~ _removed in v1.4.0.2_
 * Export
 * [⚠ ExportCSV](ExportCSV)
 * [⚠ ExportJson](ExportJson)
@@ -43,6 +43,7 @@ If you have found and tested some function that has not been added to this list 
 * FindBestDMXPatchAddr
 * FindBestFocus
 * FindNextFocus
+* FindTexture
 * FixtureType
 * FromAddr
 * [GetAttributeByUIChannel](GetAttributeByUIChannel)
@@ -95,10 +96,11 @@ If you have found and tested some function that has not been added to this list 
 * Keyboard
 * KeyboardObj
 * LoadExecConfig
+* LoadStorePreferencesFromProfile
 * [MessageBox](MessageBox)
 * Mouse
 * MouseObj
-* ~~MultiLanguage~~ removed in 1.1.4.2?
+* MultiLanguage
 * Obj
 * OverallDeviceCertificate
 * [Patch](Patch)
@@ -113,6 +115,7 @@ If you have found and tested some function that has not been added to this list 
 * RenewLayoutHook
 * [Root](Root)
 * SaveExecConfig
+* SaveStorePreferencesToProfile
 * [Selection](Selection)
 * SelectionComponentX
 * SelectionComponentY
@@ -125,7 +128,8 @@ If you have found and tested some function that has not been added to this list 
 * SelectionNotifyObject
 * [SerialNumber](SerialNumber)
 * SetBlockInput
-* Set Color
+* SetColor
+* SetFilterSettingsTarget
 * SetLED
 * SetProgPhaser
 * SetProgPhaserValue
@@ -146,6 +150,7 @@ If you have found and tested some function that has not been added to this list 
 * [Touch](Touch)
 * TouchObj
 * Unhook
+* UnhookMultiple
 * [UserVars](UserVars)
 * [Version](Version)
 * WaitModal
@@ -160,10 +165,10 @@ If you have found and tested some function that has not been added to this list 
 * dofile
 * error
 * getmetatable
-* idx
+* ~~idx~~ _removed in v1.4.0.2_
 * io
 * ipairs
-* last
+* ~~last~~ _removed in v1.4.0.2_
 * load
 * loadfile
 * math
