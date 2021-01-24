@@ -16,7 +16,7 @@ If the property name starts with a digit, contains a space or is a reserved word
 :Parent(DataObject)       | [DataPools](DataPoolsDataObject)  |
 :GetClass(DataObject)     | string                            | "Macros"
 :Children(DataObject)     | table                             | Returns a table of [Macro](MacroDataObject) Data Objects. these represent Macro pool items.
-:Create(int)              | DataObject                        | create a macro object at index of int
+:Create(int)              | DataObject                        | Create new Macro at index. See [example](#createint-example)
 :Aquire()                 | ❓More info                      |❓ 
 :Resize(int);             | ❓More info                      |❓
 
@@ -26,3 +26,13 @@ If the property name starts with a digit, contains a space or is a reserved word
 Lock | string | lock state
 No | number | Data Pool Index Number
 Name | string | Name of the DataPool
+
+## Create(int) Example
+``` lua
+local index = 1
+local macros = ShowData().DataPools.Defaults.Macros
+if (macros[index] ~= nil) then
+  macros[index]:CommandDelete() -- deletes the macro at the index
+end
+local macro = macros:Create(index) -- creates new macro
+macro.Name = "New Macro" -- renames the macro
