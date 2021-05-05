@@ -1,8 +1,8 @@
 ## Cmd(string:command, [object:undo]) : string
-### Breif:
-Enters a command on the command line with an optional undo object.
+### Brief:
+Enters a command on the command line with an optional undo object. Using Cmd() will cause the command to execute from the context of the lua script. In many cases this will function correctly, however if you have issues or your command will call the UI then use [CmdIndirect](CmdIndirect) instead.
 
-### Paramiters:
+### Parameters:
  Name | Description | Optional
 -- | -- | --
  string:command  | A command line string |
@@ -11,7 +11,7 @@ Enters a command on the command line with an optional undo object.
 ### Returns:
 string: "Ok"
 string: "Syntax Error"
-string: "Ilegal Command"
+string: "Illegal Command"
 ...
 
 ### Examples:
