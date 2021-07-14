@@ -15,16 +15,16 @@ Fixture Definition  | table | Defines the parameters of the fixture to be patche
 fixture = {
      "mode"    =         ,-- ??    : handle to DMX mode
     ,"amount"  =         ,-- int   : number of fixtures to patch
-    [,"undo"   = ]       ,-- string:
-    [,"parent" = ]       ,-- handle:
-    [,"insert_index" = ] ,-- int   :
-    [,"idtype" =]        ,-- string:
-    [,"cid"    =]        ,-- string:
-    [,"fid"    =]        ,-- string:
-    [,"name"   =]        ,-- string:
-    [,"layer"  =]        ,-- string:
-    [,"class"  =]        ,-- string:
-    [,"patch"  =]         -- array :
+    [,"undo"   = ]       ,-- string: (optional)
+    [,"parent" = ]       ,-- handle: (optional)
+    [,"insert_index" = ] ,-- int   : (optional)
+    [,"idtype" =]        ,-- string: (optional)
+    [,"cid"    =]        ,-- string: (optional)
+    [,"fid"    =]        ,-- string: (optional)
+    [,"name"   =]        ,-- string: (optional)
+    [,"layer"  =]        ,-- string: (optional)
+    [,"class"  =]        ,-- string: (optional)
+    [,"patch"  =]         -- array : (optional)
 }
 ``` 
 ### Returns:
