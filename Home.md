@@ -13,8 +13,8 @@ If you have found and tested some function that has not been added to this list 
 ***
 
 ## OBJECT-FREE API
-AddFixtures({mode:handle to DMX mode, amount:integer [,undo: string][,parent: handle][,insert_index:integer][,idtype:string][,cid:string][,fid:string][,name:string][,layer:string][,class:string][,patch:{array 1..8: string address}]}): true on success or nil
-AddIPAddress(light_userdata: interface handle): nothing
+* AddFixtures
+* AddIPAddress
 * [AddonVars](AddonVars)
 * [BuildDetails](BuildDetails)
 * [⚠ CheckDMXCollision](CheckDMXCollision)
