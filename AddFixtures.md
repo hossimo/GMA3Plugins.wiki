@@ -1,4 +1,5 @@
 ## AddFixtures
+work in progress
 ### Signature
 ```lua
 AddFixtures( table fixture_definition) : true on success or nil
@@ -10,6 +11,7 @@ Fixture Definition  | table | Defines the parameters of the fixture to be patche
 
 
 ### Fixture Definition
+```lua
 fixture = {
      "mode"    =         ,-- ??    : handle to DMX mode
     ,"amount"  =         ,-- int   : number of fixtures to patch
@@ -23,8 +25,7 @@ fixture = {
     [,"layer"  =]        ,-- string:
     [,"class"  =]        ,-- string:
     [,"patch"  =]         -- array :
-
 }
- 
+``` 
 ### Returns:
 true on success or nil
