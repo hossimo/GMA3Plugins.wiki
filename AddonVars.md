@@ -1,8 +1,15 @@
-## AddonVars()
-### Paramiters:
-None
+## AddonVars
+### Signature
+```lua
+AddonVars (string: addon_name): light userdata: addon variables
+```
+### Parameters:
+Name | Type | Description
+-- | -- | --
+addon name | string | 
+
 ### Returns:
-object: AddonVars Object
+object: Addon Variables
 
 ### Examples:
 ```lua
