@@ -305,7 +305,7 @@ CreateNeuralTraining(integer : InputLayerSize, integer: OutputLayerSize, table :
 * WaitInit
 
 
-## Referances
+## References
 * [ActivationGroup](ActivationGroup)
 * [Attribute](Attribute)
 * [AttributeDefinations](AttributeDefinations)
