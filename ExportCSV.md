@@ -7,7 +7,7 @@ Exports a text file in CSV format of the specified data to the selected file nam
 ### Paramiters:
  Name | Description | Optional
 -- | -- | --
- string : filename  | The full path and file name to store the file. Should grab the path using one of the methouds in the example since paths differ depening on drive and operation system. |
+ string : filename  | The full path and file name to store the file. Should grab the path using one of the methods in the example since paths differ deepening on drive and operating system. |
  table : data | The data you want to save to disk |
 
 ### Returns:
