@@ -1,11 +1,11 @@
 # grandMA3 LUA Functions
-*Index updated for 1.5.2.1*
+*Index updated for 1.6.x*
 
 ### Please note
 The below information is not official and has been tested on a trial and error basis; thus may be missing or incorrect information. Please take care when using any of the below functions. The below index of functions has been updated but linked documents may not have been updated at this point.
 
 ### Official Documentation
-As of 1.5.2 MA Lighting has started provide information regarding Lua and API functions. You can find further information in the [Help pages](https://help2.malighting.com/Page/grandMA3/lua_functions/en/). Additionally you can now export a list of functions in your current version of software using the [HelpLua](https://help2.malighting.com/Page/grandMA3/lua_function_list/en/) command. the below list is durrived from the HelpLua command on software version 1.5.2.1.
+As of 1.5.2 MA Lighting has started provide information regarding Lua and API functions. You can find further information in the [Help pages](https://help2.malighting.com/Page/grandMA3/lua_functions/en/). Additionally you can now export a list of functions in your current version of software using the [HelpLua](https://help2.malighting.com/Page/grandMA3/lua_function_list/en/) command. the below list is derived from the HelpLua command on software version 1.5.2.1.
 
 ### How can I help?
 If you have found and tested some function that has not been added to this list you can create an [Issue](https://github.com/hossimo/GMA3Plugins/issues/new?assignees=&labels=documentation&template=wiki-template.md&title=WIKI+-+TEMPLATE%28%29) with the details.
@@ -78,7 +78,9 @@ CreateNeuralTraining(integer : InputLayerSize, integer: OutputLayerSize, table :
 * GetRTChannel
 * GetRTChannelCount
 * GetRTChannels
+* GetSample
 * GetSelectedAttribute
+* GetShowFileStatus
 * [GetSubfixture](GetSubfixture)
 * [GetSubfixtureCount](GetSubfixtureCount)
 * [GetTokenName](GetTokenName)
@@ -124,6 +126,7 @@ CreateNeuralTraining(integer : InputLayerSize, integer: OutputLayerSize, table :
 * [Root](Root)
 * RTSectionDeltaTime
 * SaveExecConfig
+* SelectedSequence
 * [Selection](Selection)
 * SelectionComponentX
 * SelectionComponentY
