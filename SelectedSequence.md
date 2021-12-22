@@ -9,7 +9,7 @@ Returns the currently selected Sequence DataObject.
 ### Returns:
 Type | Description
 -- | --
-[SequenceDataObject] | selected sequence object
+[SequenceDataObject](SequenceDataObject) | selected sequence object
 
 ### Examples:
 ```lua
