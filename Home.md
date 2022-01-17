@@ -112,7 +112,7 @@ CreateNeuralTraining(integer : InputLayerSize, integer: OutputLayerSize, table :
 * Mouse
 * MouseObj
 * [Obj](Obj): table
-* ObjectList
+* [ObjectList](ObjectList)
 * OverallDeviceCertificate
 * [Patch](Patch)
 * PluginVars
