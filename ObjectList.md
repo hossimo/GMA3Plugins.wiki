@@ -43,7 +43,6 @@ end
 
 
 function Main ()
-    Printf("Start")
     ReturnData("Fixture 1 Thru 10") -- ask for some fixtures
     ReturnData("Seq thru") -- ask for all sequences
 end
