@@ -28,7 +28,7 @@ If you have found and tested some function that has not been added to this list 
 * ColMeasureDeviceDarkCalibrate
 * ColMeasureDeviceDoMeasurement
 * [Confirm](Confirm)
-CreateNeuralTraining(integer : InputLayerSize, integer: OutputLayerSize, table : TrainingValues, String : filename): 
+* CreateNeuralTraining
 * [CreateUndo](CreateUndo)
 * [CurrentExecPage](CurrentExecPage)
 * [CurrentProfile](CurrentProfile)
