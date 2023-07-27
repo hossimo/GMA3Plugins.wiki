@@ -32,7 +32,7 @@ If you have found and tested some function that has not been added to this list 
 * [CreateUndo](CreateUndo)
 * [CurrentExecPage](CurrentExecPage)
 * [CurrentProfile](CurrentProfile)
-* CurrentUser
+* [CurrentUser](CurrentUser)
 * [DataPool](DataPool)
 * [DefaultDisplayPositions](DefaultDisplayPositions)
 * [DelVar](DelVar)
@@ -318,9 +318,9 @@ If you have found and tested some function that has not been added to this list 
 * [Root Data Object](RootDataObject)
 * [ShowData Data Object](ShowDataDataObject)
 * [SubFixture Data Object](SubfixtureDataObject)
-* [UserProfile](UserProfile)
 * [Text Input Plugins](Text-Input-Plugins)
-
+* [UserProfile](UserProfile)
+* [UserDataObject](UserDataObject)
 ## LUA specific
 * _G
 * _VERSION
