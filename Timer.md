@@ -17,8 +17,7 @@ cleanup | function | Runs this function once the max_count has been hit | ✔
 context | userdata | ⚠ Not sure what this should be, perhaps a display_handle? if you pass nil to this parameter then the cleanup will not be run!| ✔
 
 ### Returns:
-Type | Description
--- | --
+nil
 
 ### Examples:
 ```lua
