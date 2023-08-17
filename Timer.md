@@ -7,7 +7,7 @@ Runs a function 1 or more times based on the max_count and with a delay in secon
 - max_count MUST be a integer, 0 = forever
 - the final userdata objects function is not known, if you pass it the Cleanup function may not run.
 
-### Paramiters:
+### Parameters:
  Name | Type  | Description | Optional
 -- | -- | -- | --
 onTick  | function | a global function to call each tick |
