@@ -1,5 +1,5 @@
 # grandMA3 LUA Functions
-*Index updated for 1.6.x*
+*Index updated for 2.0.0.4*
 
 ### Please note
 The below information is not official and has been tested on a trial-and-error basis; thus may be missing or incorrect information. Please take care when using any of the below functions. The below index of functions has been updated but linked documents may not have been updated at this point.
@@ -12,37 +12,18 @@ If you have found and tested some function that has not been added to this list 
 
 ***
 
-## New in V2
-
-* CmdlineChildren()
-* CurrentCue()
-* CurrentScreenConfig()
-* FirstDmxModeFixture()
-* GetScreenContent()
-* GetSelectedAttribute()
-* GridMoveSelection()
-* GridsGetColumnById()
+## New in v2.0 but not listed in [HelpLua](https://help.malighting.com/grandMA3/2.0/HTML/keyword_helplua.html).
 * GridsGetExpandedHeaderCellState()
-* GridsGetRowById()
-* IsLocked()
-* [NeedShowSave](NeedShowSave)
-* NextDmxModeFixture()
 * ReleaseProfiling()
-* SelectedFeature()
-* SelectedLayout()
-* SelectedTimecode()
-* SelectedTimer()
-* SetChildrenRecursive()
-* TestPlaybackOutput()
-* TestPlaybackOutputSteps()
 
 ## OBJECT-FREE API
 * [AddFixtures](AddFixtures)
-* AddIPAddress
+* ~~AddIPAddress (v2.0)~~
 * [AddonVars](AddonVars)
 * [BuildDetails](BuildDetails)
 * [⚠ CheckDMXCollision](CheckDMXCollision)
 * [CheckFIDCollision](CheckFIDCollision)
+* ClassExists (v2.0)
 * [⚠ CloseAllOverlays](CloseAllOverlays)
 * [CloseUndo](CloseUndo)
 * [Cmd](Cmd)
@@ -51,20 +32,29 @@ If you have found and tested some function that has not been added to this list 
 * CmdObj
 * ColMeasureDeviceDarkCalibrate
 * ColMeasureDeviceDoMeasurement
+* ConfigTable (v2.0)
 * [Confirm](Confirm)
-* CreateNeuralTraining
+* CreateDirectoryRecursive (v2.0)
+* ~~CreateNeuralTraining (v2.0)~~
+* CreateMultiPatch (v2.0)
 * [CreateUndo](CreateUndo)
+* CurrentEnvironment (v2.0)
 * [CurrentExecPage](CurrentExecPage)
 * [CurrentProfile](CurrentProfile)
+* CurrentScreenConfig (v2.0)
 * [CurrentUser](CurrentUser)
 * [DataPool](DataPool)
 * [DefaultDisplayPositions](DefaultDisplayPositions)
 * [DelVar](DelVar)
-* DeleteIPAddress
+* ~~DeleteIPAddress (v2.0)~~
 * [DeskLocked](DeskLocked)
+* DeviceConfiguration (v2.0)
+* DevMode3d (v2.0)
 * DirList
+* DrawPointer (v2.0)
+* DumpAllHooks (v2.0)
 * [Echo](Echo)
-* [Enums](Enums): table
+* ~~[Enums](Enums): table (v2.0)~~
 * [ErrEcho](ErrEcho)
 * [ErrPrintf](ErrPrintf)
 * Export
@@ -75,22 +65,28 @@ If you have found and tested some function that has not been added to this list 
 * FindBestFocus
 * FindNextFocus
 * FindTexture
+* FirstDmxModeFixture (v2.0)
 * FixtureType
 * FromAddr
+* GetApiDescriptor (v2.0)
 * [GetAttributeByUIChannel](GetAttributeByUIChannel)
 * [GetAttributeCount](GetAttributeCount)
 * [GetAttributeIndex](GetAttributeIndex)
 * GetButton
 * GetChannelFunction
 * GetChannelFunctionIndex
+* GetClassDerivationLevel (v2.0)
+* GetCurrentCue (v2.0)
+* GetDebugFPS (v2.0)
 * [GetDisplayByIndex](GetDisplayByIndex)
 * [GetDisplayCollect](GetDisplayCollect)
 * [GetDMXUniverse](GetDMXUniverse)
 * [GetDMXValue](GetDMXValue)
 * GetExecutor
-* GetFailedFrameCounter
+* ~~GetFailedFrameCounter (v2.0)~~
 * GetFocus
 * GetFocusDisplay
+* GetObjApiDescriptor (v2.0)
 * [⚠ GetPath](GetPath)
 * [GetPathOverrideFor](GetPathOverrideFor)
 * [GetPathSeparator](GetPathSeparator)
@@ -99,10 +95,12 @@ If you have found and tested some function that has not been added to this list 
 * GetProgPhaser
 * GetProgPhaserValue
 * GetPropertyColumnId
+* GetRemoteVideoInfo (v2.0)
 * GetRTChannel
 * GetRTChannelCount
 * GetRTChannels
 * GetSample
+* GetScreenContent (v2.0)
 * GetSelectedAttribute
 * GetShowFileStatus
 * [GetSubfixture](GetSubfixture)
@@ -127,6 +125,7 @@ If you have found and tested some function that has not been added to this list 
 * Import
 * [IncProgress](IncProgress)
 * IntToHandle
+* IsClassDerivedFrom (v2.0)
 * IsObjectValid
 * Keyboard
 * KeyboardObj
@@ -135,22 +134,30 @@ If you have found and tested some function that has not been added to this list 
 * [MessageBox](MessageBox)
 * Mouse
 * MouseObj
-* [Obj](Obj): table
+* ~[Obj](Obj): table~
+* [NeedShowSave (v2.0)](NeedShowSave)
+* NextDmxModeFixture (v2.0)
 * [ObjectList](ObjectList)
 * OverallDeviceCertificate
 * [Patch](Patch)
 * PluginVars
 * [PopupInput](PopupInput)
+* PrepareWaitObjectChange (v2.0)
 * [Printf](Printf)
 * Programmer
 * ProgrammerPart
 * Pult
 * RefreshLibrary
 * ReleaseType
+* RemoteCommand (v2.0)
 * [Root](Root)
-* RTSectionDeltaTime
+* ~~RTSectionDeltaTime~~
 * SaveExecConfig
+* SelectedFeature (v2.0)
+* SelectedLayout (v2.0)
 * SelectedSequence
+* SelectedTimecode (v2.0)
+* SelectedTimer (v2.0)
 * [Selection](Selection)
 * SelectionComponentX
 * SelectionComponentY
@@ -170,7 +177,7 @@ If you have found and tested some function that has not been added to this list 
 * [SetProgress](SetProgress)
 * [SetProgressRange](SetProgressRange)
 * [SetProgressText](SetProgressText)
-* SetRTTimeAllowance
+* ~~SetRTTimeAllowance~~
 * [SetVar](SetVar)
 * [ShowData](ShowData)
 * ShowSettings
@@ -178,6 +185,8 @@ If you have found and tested some function that has not been added to this list 
 * [StopProgress](StopProgress)
 * StrToHandle
 * [SyncFS](SyncFS)
+* TestPlaybackOutput (v2.0)
+* TestPlaybackOutputSteps (v2.0)
 * [TextInput](TextInput)
 * [Time](Time)
 * [⚠ Timer](Timer)
@@ -212,6 +221,8 @@ If you have found and tested some function that has not been added to this list 
 * Children
 * ClearList
 * ClearUIChildren
+* CmdlineChildren (v2.0)
+* CmdlinePtr
 * CommandAt
 * CommandCall
 * CommandCreateDefaults
@@ -223,6 +234,7 @@ If you have found and tested some function that has not been added to this list 
 * Create
 * CurrentChild
 * Delete
+* Dump (v2.0)
 * Export
 * Find
 * FindListItemByName
@@ -234,11 +246,14 @@ If you have found and tested some function that has not been added to this list 
 * GetAssignedObj
 * GetChildClass
 * GetClass
+* GetDependencies (v2.0)
 * GetDisplay
 * GetDisplayIndex
 * GetExportFileName
 * GetFader
 * GetFaderText
+* GetLineAt (v2.0)
+* GetLineCount (v2.0)
 * GetListItemAppearance
 * GetListItemButton
 * GetListItemName
@@ -247,6 +262,7 @@ If you have found and tested some function that has not been added to this list 
 * GetListItemValueStr
 * GetListSelectedItemIndex
 * GetOverlay
+* GetReferences (v2.0)
 * GetScreen
 * GetUIChild
 * GetUIChildrenCount
@@ -266,14 +282,20 @@ If you have found and tested some function that has not been added to this list 
 * GridGetSettings
 * GridIsCellReadOnly
 * GridIsCellVisible
+* GridMoveSelection (v2.0)
 * GridScrollCellIntoView
 * GridSetColumnSize
+* GridsGetColumnById (v2.0)
 * GridsGetExpandHeaderCell
+* GridsGetExpandHeaderCellState (v2.0)
 * GridsGetLevelButtonWidth
+* GridsGetRowById (v2.0)
 * HasActivePlayback
+* HasDependencies (v2.0)
 * HasEditSettingUI
 * HasEditUI
 * HasParent
+* HasReferences (v2.0)
 * HookDelete
 * Import
 * Index
@@ -282,18 +304,25 @@ If you have found and tested some function that has not been added to this list 
 * InputRun
 * InputSetAdditionalParameter
 * InputSetEditTitle
+* InputSetMaxLength (v2.0)
 * InputSetTitle
+* InputSetValue (v2.0)
 * Insert
 * IsClass
 * IsEmpty
+* IsEnabled (v2.0)
 * IsListItemEmpty
+* IsLocked (v2.0)
 * IsListItemEnabled
 * IsValid
+* IsVisible (v2.0)
 * Load
 * MaxCount
 * OverlaySetCloseCallback
 * Parent
+* PrepareAccess (v2.0)
 * PropertyCount
+* PropertyInfo (v2.0)
 * PropertyName
 * PropertyType
 * Ptr
@@ -312,7 +341,11 @@ If you have found and tested some function that has not been added to this list 
 * SelectListItemByValue
 * Set
 * SetChildren
-* SetEmptyListItem
+* ~~SetEmptyListItem~~
+* SetChildrenRecursive (v2.0)
+* SetContextSensHelpLink (v2.0)
+* SetEmptyListItem (v2.0)
+* SetEnabledListItem (v2.0)
 * SetEnabledListItem
 * SetFader
 * SetListItemAppearance
