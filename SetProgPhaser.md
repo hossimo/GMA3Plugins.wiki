@@ -1,6 +1,7 @@
 ## SetProgPhaser
-```
+
 ### Signature
+```
 SetProgPhaser(
   integer:ui_channel_index,
   {
@@ -31,8 +32,6 @@ SetProgPhaser(
 ### Paramiters:
  Name | Description | Optional
 -- | -- | --
- number : uichannelindex  | a thing |
- table : options | an optional thing |
 
 ### Returns:
 nil
