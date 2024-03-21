@@ -12,6 +12,30 @@ If you have found and tested some function that has not been added to this list 
 
 ***
 
+## New in V2
+
+* CmdlineChildren()
+* CurrentCue()
+* CurrentScreenConfig()
+* FirstDmxModeFixture()
+* GetScreenContent()
+* GetSelectedAttribute()
+* GridMoveSelection()
+* GridsGetColumnById()
+* GridsGetExpandedHeaderCellState()
+* GridsGetRowById()
+* IsLocked()
+* NeedShowSave()
+* NextDmxModeFixture()
+* ReleaseProfiling()
+* SelectedFeature()
+* SelectedLayout()
+* SelectedTimecode()
+* SelectedTimer()
+* SetChildrenRecursive()
+* TestPlaybackOutput()
+* TestPlaybackOutputSteps()
+
 ## OBJECT-FREE API
 * [AddFixtures](AddFixtures)
 * AddIPAddress
