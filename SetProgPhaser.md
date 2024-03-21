@@ -1,4 +1,30 @@
-## SetProgPhaser(number: uichannelindex, table: options) : nil
+## SetProgPhaser
+```
+### Signature
+SetProgPhaser(
+  integer:ui_channel_index,
+  {
+    ['abs_preset'=light_userdata:handle>],
+    ['rel_preset'=light_userdata:handle],
+    ['fade'=integer:seconds],
+    ['delay'=integer:seconds],
+    ['speed'=integer:hz],
+    ['phase'=integer:degree],
+    ['measure'=integer:value],
+    ['gridpos'=integer:value],
+    {
+      ['channel_function'=integer:value],
+      ['absolute'=integer:percent],
+      ['absolute_value'=integer:value],
+      ['relative'=integer:percent],
+      ['accel'=integer:percent],
+      [, 'accel_type'=integer:enum_value(Enums.SplineType)]],
+      ['decel'=integer:percent[,
+        'decel_type'=integer:enum_value(Enums.SplineType)]],
+      ['trans'=integer:percent],
+      ['width'=integer:percent],
+      ['integrated'=light_userdata:preset_handle]}}): nothing
+```
 ### Brief:
 🛑 THIS IS NOT TESTED OR COMPLEATED 🛑
 
