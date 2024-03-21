@@ -18,18 +18,19 @@ SetProgPhaser(
       ['absolute'=integer:percent],
       ['absolute_value'=integer:value],
       ['relative'=integer:percent],
-      ['accel'=integer:percent],
-      [, 'accel_type'=integer:enum_value(Enums.SplineType)]],
-      ['decel'=integer:percent[,
-        'decel_type'=integer:enum_value(Enums.SplineType)]],
+      ['accel'=integer:percent[,'accel_type'=integer:enum_value(Enums.SplineType)]],
+      ['decel'=integer:percent[,'decel_type'=integer:enum_value(Enums.SplineType)]],
       ['trans'=integer:percent],
       ['width'=integer:percent],
-      ['integrated'=light_userdata:preset_handle]}}): nothing
+      ['integrated'=light_userdata:preset_handle]
+    }
+  }
+): nothing
 ```
 ### Brief:
-🛑 THIS IS NOT TESTED OR COMPLEATED 🛑
+🛑 THIS IS NOT TESTED OR COMPLETED 🛑
 
-### Paramiters:
+### Parameters:
  Name | Description | Optional
 -- | -- | --
 
