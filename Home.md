@@ -172,7 +172,7 @@ If you have found and tested some function that has not been added to this list 
 * SetBlockInput
 * SetColor
 * SetLED
-* SetProgPhaser
+* [SetProgPhaser](SetProgPhaser)
 * SetProgPhaserValue
 * [SetProgress](SetProgress)
 * [SetProgressRange](SetProgressRange)
