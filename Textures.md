@@ -3,8 +3,8 @@ Index | Name | Image
 ---|---|---
 1 | white | ![white](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/white.png) 
 2 | transp | ![transp](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/transp.png) 
-3 | grad_round_h | ![grad_round_h](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/grad_round_h.png) 
-4 | grad_round_v | ![grad_round_v](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/grad_round_v.png) 
+3 | grad_round_h | ![grad_round_h](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/gradient_round_h.png) 
+4 | grad_round_v | ![grad_round_v](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/gradient_round_v.png) 
 5 | fader_slot | ![fader_slot](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/fader_slot.png) 
 6 | led | ![led](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/led.png) 
 7 | led_rect | ![led_rect](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/led_rect.png) 
