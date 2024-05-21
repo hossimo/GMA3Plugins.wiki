@@ -375,6 +375,7 @@ If you have found and tested some function that has not been added to this list 
 * [Root Data Object](RootDataObject)
 * [ShowData Data Object](ShowDataDataObject)
 * [SubFixture Data Object](SubfixtureDataObject)
+* [Textures](Textures)
 * [Text Input Plugins](Text-Input-Plugins)
 * [UserProfile](UserProfile)
 * [UserDataObject](UserDataObject)
