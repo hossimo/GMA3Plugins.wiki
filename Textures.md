@@ -219,6 +219,10 @@ Index | Name | Image
 216 | slider_v | ![slider_v](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/slider_v.png) 
 217 | slider_h | ![slider_h](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/slider_h.png) 
 218 | flow_separator_h | ![flow_separator_h](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/flow_separator_h.png) 
+
+## Corners
+Index | Name | Image
+---|---|---
 219 | corner0 | ![corner0](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner0.png) 
 220 | corner1 | ![corner1](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner1.png) 
 221 | corner2 | ![corner2](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner2.png) 
@@ -234,7 +238,11 @@ Index | Name | Image
 231 | corner12 | ![corner12](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner12.png) 
 232 | corner13 | ![corner13](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner13.png) 
 233 | corner14 | ![corner14](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner14.png) 
-234 | corner15 | ![corner15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner15.png) 
+234 | corner15 | ![corner15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner15.png)
+
+## Small Corners
+Index | Name | Image
+---|---|---
 235 | small_corner0 | ![small_corner0](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner0.png) 
 236 | small_corner1 | ![small_corner1](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner1.png) 
 237 | small_corner2 | ![small_corner2](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner2.png) 
@@ -250,7 +258,11 @@ Index | Name | Image
 247 | small_corner12 | ![small_corner12](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner12.png) 
 248 | small_corner13 | ![small_corner13](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner13.png) 
 249 | small_corner14 | ![small_corner14](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner14.png) 
-250 | small_corner15 | ![small_corner15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner15.png) 
+250 | small_corner15 | ![small_corner15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_corner15.png)
+
+## Frames
+Index | Name | Image
+---|---|---
 251 | frame0 | ![frame0](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame0.png) 
 252 | frame1 | ![frame1](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame1.png) 
 253 | frame2 | ![frame2](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame2.png) 
@@ -267,6 +279,9 @@ Index | Name | Image
 264 | frame13 | ![frame13](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame13.png) 
 265 | frame14 | ![frame14](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame14.png) 
 266 | frame15 | ![frame15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/frame15.png) 
+## Small Frames
+Index | Name | Image
+---|---|---
 267 | small_frame0 | ![small_frame0](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame0.png) 
 268 | small_frame1 | ![small_frame1](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame1.png) 
 269 | small_frame2 | ![small_frame2](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame2.png) 
@@ -282,7 +297,11 @@ Index | Name | Image
 279 | small_frame12 | ![small_frame12](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame12.png) 
 280 | small_frame13 | ![small_frame13](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame13.png) 
 281 | small_frame14 | ![small_frame14](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame14.png) 
-282 | small_frame15 | ![small_frame15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame15.png) 
+282 | small_frame15 | ![small_frame15](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/small_frame15.png)
+
+
+Index | Name | Image
+---|---|---
 283 | corner15_small | ![corner15_small](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/corner15_small.png) 
 284 | resize_corner | ![resize_corner](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/resize_corner.png) 
 285 | resize_corner_50px | ![resize_corner_50px](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/resize_corner_50px.png) 
@@ -582,6 +601,10 @@ Index | Name | Image
 579 | playback_tracked | ![playback_tracked](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/tracked.png) 
 580 | ts_greater_zero | ![ts_greater_zero](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/ts_greater_zero.png) 
 581 | ts_rising_from_zero | ![ts_rising_from_zero](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/ts_rising_from_zero.png) 
+
+## Views
+Index | Name | Image
+---|---|---
 582 | view_at_0000001 | ![view_at_0000001](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_0000001.png) 
 583 | view_at_0000010 | ![view_at_0000010](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_0000010.png) 
 584 | view_at_0000011 | ![view_at_0000011](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_0000011.png) 
@@ -709,6 +732,9 @@ Index | Name | Image
 706 | view_at_1111101 | ![view_at_1111101](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_1111101.png) 
 707 | view_at_1111110 | ![view_at_1111110](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_1111110.png) 
 708 | view_at_1111111 | ![view_at_1111111](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/view_at_1111111.png) 
+
+Index | Name | Image
+---|---|---
 709 | logo_ball | ![logo_ball](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/ma_logo_ball.png) 
 710 | gma2 | ![gma2](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/logo_gma2_24px.png) 
 711 | gma3 | ![gma3](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/logo_gma3_24px.png) 
