@@ -1,4 +1,4 @@
-### Textures
+### Textures (Checked in 2.0.2.0)
 Index | Name | Image
 ---|---|---
 1 | white | ![white](https://github.com/hossimo/GMA3Plugins/blob/master/Textures/white.png) 
