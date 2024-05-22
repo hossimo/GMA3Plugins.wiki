@@ -4,10 +4,13 @@ This is just a placeholder while I think about it:
 * Button
 * CloseButton
 * DialogFrame
+* EncoderControl
 * IndicatorButton
+* IndicatorControl
 * LineEdit
 * PropertyInput
 * ResizeCorner
+* ScreenEncoderControl
 * SwipeButton
 * TitleBar
 * TitleButton
