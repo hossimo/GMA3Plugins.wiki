@@ -379,6 +379,8 @@ If you have found and tested some function that has not been added to this list 
 * [Text Input Plugins](Text-Input-Plugins)
 * [UserProfile](UserProfile)
 * [UserDataObject](UserDataObject)
+* [UI Types](UI-Types)
+
 ## LUA specific
 * _G
 * _VERSION
