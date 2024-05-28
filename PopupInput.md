@@ -14,13 +14,13 @@ PopupInput(
    render_options:{left_icon,number,right_icon},
    useTopLeft:bool,
    properties:{prop:value}
-}): string:value
+}): int:index, string:value
 ```
 
 ### Brief:
 Displays a Radio or Option list the user can select an item from and returns what item the user selected.
 
-This seems to allow several types for options including strings, numbers and maybe, LUA or other display handles. more information is needed.
+This seems to allow several types of options including strings, numbers and maybe, LUA or other display handles. more information is needed.
 
 ### Parameters:
  Name | Description | Optional
@@ -37,10 +37,13 @@ useTopLeft:bool | Affects the origin of the dialog, not exactly sure how | ✔
 properties:table? | {prop:value} - Needs more info | ✔
 
 
-### Returns:
-nil: if user cancels
+### Returns (multi-return):
+choiceIndex, choiceText
 
-int: zero based selected value
+nil: both the `choiceIndex` and `choiceText` will return nil if the user cancels the selection.
+
+int: **zero-based** selected value
+string: Text of the selected item
 
 *error documentation says it returns a string:value*
 
@@ -62,12 +65,12 @@ local function Main(display_handle)
    popupData["useTopLeft"] = false -- changes dialog origin, but not sure how
    popupData["properties"] = nil -- not sure of valid properties.
  
-   local r = PopupInput(popupData)  --calls the popup with our options
+   local choiceIndex, choiceText = PopupInput(popupData)  --calls the popup with our options
 
-   if r == nil then  -- check the results (returns int or nil)
+   if index == nil then  -- check the results (returns int or nil)
       ErrPrintf("Nothing on your pizza Wierd!")
    else
-      Printf("result: " .. r .. " is type: " .. type(r)) -- result: 0 is type number
+      Printf("result: " .. choiceIndex .. " is type: " .. type(choiceIndex) .. " and value " .. choiceText ) -- result: 0 is type number
    end
 end
 return Main
