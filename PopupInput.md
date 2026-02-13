@@ -67,7 +67,7 @@ local function Main(display_handle)
  
    local choiceIndex, choiceText = PopupInput(popupData)  --calls the popup with our options
 
-   if index == nil then  -- check the results (returns int or nil)
+   if choiceIndex == nil then  -- check the results (returns int or nil)
       ErrPrintf("Nothing on your pizza Wierd!")
    else
       Printf("result: " .. choiceIndex .. " is type: " .. type(choiceIndex) .. " and value " .. choiceText ) -- result: 0 is type number
